@@ -24,10 +24,10 @@ p {
   max-width: 600px;
   margin: 1rem auto;
 }
-.tooltip,
+/* .tooltip,
 .back-to-top-btn {
   display: none;
-}
+} */
 .main-header {
   background-color: red;
   padding: 1rem;
@@ -67,4 +67,24 @@ p {
   width: 80%;
   max-width: 500px;
   text-align: center;
+}
+
+/* Update this rule */
+.tooltip {
+  display: inline-block; /* Change from none */
+  position: absolute;
+  bottom: 100%; /* Position it just above the parent p tag */
+  left: 50%;
+  transform: translateX(-50%); /* Center it horizontally */
+  background-color: lightcoral;
+  color: #1a1a1a;
+  padding: 0.5rem 1rem;
+  border-radius: 3px;
+  margin-bottom: 10px; /* Add some space */
+  opacity: 0; /* Make it invisible by default */
+  transition: opacity 0.3s ease; /* Smooth fade effect */
+}
+/* Add this new rule */
+.foreground-text:hover .tooltip {
+  opacity: 1; /* Make it visible on hover */
 }
