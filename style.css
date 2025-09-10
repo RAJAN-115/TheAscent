@@ -28,11 +28,25 @@ p {
 .back-to-top-btn {
   display: none;
 }
-.main-header{
+.main-header {
   background-color: red;
   padding: 1rem;
   text-align: center;
   position: sticky;
   top: 0;
   z-index: 10px;
+}
+.parallax-container {
+  border: 5px solid darkgreen; /* You can keep or remove this */
+  min-height: 100vh;
+  box-sizing: border-box;
+  background-image: url('https://images.unsplash.com/photo-1448375240586-882707db888b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80');
+  background-size: cover;
+   background-attachment: fixed; /* This creates the parallax scroll effect */
+  background-position: center;
+   display: flex;
+    justify-content: center;
+    align-items: center;
+
+  position: relative; /* This is the ANCHOR */
 }
