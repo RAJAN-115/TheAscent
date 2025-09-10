@@ -88,3 +88,33 @@ p {
 .foreground-text:hover .tooltip {
   opacity: 1; /* Make it visible on hover */
 }
+
+
+
+/* Find and replace this rule */
+/* Find and replace this rule */
+.back-to-top-btn {
+    /* The magic happens here 👇 */
+    position: fixed;
+    bottom: 20px; /* 20px from the bottom of the viewport */
+    right: 20px;  /* 20px from the right of the viewport */
+
+    /* Styling to make it look like a button */
+    display: grid; /* A simple way to center the text */
+    place-items: center;
+    width: 50px;
+    height: 50px;
+    background-color: lightcoral;
+    color: #1a1a1a;
+    text-decoration: none;
+    border-radius: 50%;
+    font-size: 1.5rem;
+    font-weight: bold;
+    opacity: 0.8;
+    transition: opacity 0.3s;
+}
+
+/* Add a hover effect for good measure */
+.back-to-top-btn:hover {
+    opacity: 1;
+}
